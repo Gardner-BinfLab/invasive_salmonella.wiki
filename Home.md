@@ -6,6 +6,9 @@ This repository should allow you to do two things:
 * Build you own model for learning which genes are involved in adaptation to the niche or phenotype you are studying
 * Use our model of Salmonella invasiveness to determine the invasiveness index of your own Salmonella isolates. 
 
+## Requirements
+To run these analyses, you need to have [HMMER3.0](http://hmmer.org/) and [R Studio](https://www.rstudio.com/) installed, and will need to install some R packages, outlined in each of the R notebooks provided for analysis. 
+
 ## Building your own model
 
 To build a model, you need FASTA files of protein coding genes for each of your isolates of interest, and orthology relationships between the proteins from your isolates of interest (we have designed the model building script to take output from Roary). 
