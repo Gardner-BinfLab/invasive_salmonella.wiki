@@ -18,7 +18,7 @@ To generate the FASTA files for a large number of isolates, we have provided a s
 vcfandgff_to_fasta <vcf file> <gff file> <prefix for FASTA files>
 ```
 
-Firstly, it is important to make sure that any sequences with internal stop codons are trimmed, because HMMER will ignore the stop codon and keep scoring residues past this point as if they are translated. We have included a script to do this:
+It is important to make sure that any sequences with internal stop codons are trimmed, because HMMER will ignore the stop codon and keep scoring residues past this point as if they are translated. We have included a script to do this:
 ```
 trimtruncations.pl <FASTA file>
 ```
