@@ -28,10 +28,12 @@ You will need to run an hmmsearch over each of your proteome files and put each 
 mkdir search
 # for each isolate:
 hmmearch --domtblout search/<strain_id>.search eggNOG.hmm <FASTA file>.trim
-parse_hmmsearch.pl search/<strain_id>.search
 ```
-
-Once you have your parsed hmmsearch output and your Roary output, you're ready to run the build_rf.Rmd R notebook. It has instructions about how to run each step. 
+Next, you will need to use your hmmsearch output and Roary ortholog calls to put together a table of bitscores for each of your orthologous groups:
+```
+parse_bitscores <Roary gene_presence_absence.csv fie path> search
+```
+Once you have your table of bitscores, you're ready to run the build_rf.Rmd R notebook. It has instructions about how to run each step. 
 
 ## Testing your own isolates against our model
 
