@@ -7,7 +7,7 @@ This repository should allow you to do two things:
 * Use our model of Salmonella invasiveness to determine the invasiveness index of your own Salmonella isolates. 
 
 ## Requirements
-To run these analyses, you need to have [HMMER3.0](http://hmmer.org/) and [R Studio](https://www.rstudio.com/) installed, and will need to install some R packages, outlined in each of the R notebooks provided for analysis. 
+To run these analyses, you need to have Perl, R, [R Studio](https://www.rstudio.com/) and [HMMER3.0](http://hmmer.org/) installed, and will need to install some R packages, outlined in each of the R notebooks provided for analysis. 
 
 ## Building your own model
 
