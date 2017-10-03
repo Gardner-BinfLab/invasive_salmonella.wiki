@@ -20,7 +20,7 @@ hmmearch --domtblout search/<strain_id>.search eggNOG.hmm <FASTA file>.trim
 ```
 Next, you will need to use your hmmsearch output and Roary ortholog calls to put together a table of bitscores for each of your orthologous groups:
 ```
-parse_bitscores.pl <Roary gene_presence_absence.csv fie path> search
+parse_bitscores.pl <Roary gene_presence_absence.csv file path> search
 ```
 Once you have your table of bitscores, you're ready to run the build_rf.Rmd R notebook. It has instructions about how to run each step. 
 
