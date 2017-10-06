@@ -4,12 +4,12 @@ To build a model, you need FASTA files of protein coding genes for each of your 
 
 To generate the FASTA files for a large number of isolates, we have provided a script (vcfandgff_to_fasta.pl) which can take a VCF file for each isolate and the GFF file for the reference genome it was mapped to for SNP calling, and produce edited protein sequences for analysis. Usage below:
 ```
-vcfandgff_to_fasta.pl <vcf file> <gff file> <prefix for FASTA files>
+./vcfandgff_to_fasta.pl <vcf file> <gff file> <prefix for FASTA files>
 ```
 
 It is important to make sure that any sequences with internal stop codons are trimmed, because HMMER will ignore the stop codon and keep scoring residues past this point as if they are translated. We have included a script to do this:
 ```
-trimtruncations.pl <FASTA file>
+./trimtruncations.pl <FASTA file>
 ```
 
 You will need to run an hmmsearch over each of your proteome files and put each output file in a folder called "search":
@@ -20,7 +20,7 @@ hmmearch --domtblout search/<strain_id>.search eggNOG.hmm <FASTA file>.trim
 ```
 Next, you will need to use your hmmsearch output and Roary ortholog calls to put together a table of bitscores for each of your orthologous groups:
 ```
-parse_bitscores.pl <Roary gene_presence_absence.csv file path> search
+./parse_bitscores.pl <Roary gene_presence_absence.csv file path> search
 ```
 Once you have your table of bitscores, you're ready to run the build_rf.Rmd R notebook. It has instructions about how to run each step. 
 
