@@ -16,7 +16,7 @@ You will need to run an hmmsearch over each of your proteome files and put each 
 ```
 mkdir search
 # for each isolate:
-hmmearch --domtblout search/<strain_id>.search eggNOG.hmm <FASTA file>.trim
+hmmsearch --domtblout search/<strain_id>.search eggNOG.hmm <FASTA file>.trim
 ```
 Next, you will need to use your hmmsearch output and Roary ortholog calls to put together a table of bitscores for each of your orthologous groups:
 ```
