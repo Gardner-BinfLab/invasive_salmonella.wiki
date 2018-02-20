@@ -12,8 +12,14 @@ It is important to make sure that any sequences with internal stop codons are tr
 ./trimtruncations.pl <FASTA file>
 ```
 
-You will need to run an hmmsearch over each of your proteome files and put each output file in a folder called "search":
+You will need to run an hmmsearch over each of your proteome files and put each output file in a folder called "search". 
+
+We recommend using an HMM database from eggNOG (http://eggnogdb.embl.de/) appropriate for your taxonomic group, e.g. we use the gammaproteobacterial models for our Salmonella analysis. Download the full set of HMMs from the website then concatenate all .hmm files into a single hmm database (in this case called eggNOG.hmm): 
+
 ```
+cat xNOG.hmm/*.hmm > eggNOG.hmm
+hmmpress eggNOG.hmm
+
 mkdir search
 # for each isolate:
 hmmsearch --domtblout search/<strain_id>.search eggNOG.hmm <FASTA file>.trim
