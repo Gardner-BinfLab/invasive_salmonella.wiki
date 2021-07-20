@@ -1,4 +1,6 @@
-All of the code you will need to run this analysis is located in the fastq_pipeline directory. The pipeline requires the following to run:
+There are two approaches you can use to run the model on your own isolates, located in the directories `fastq_pipeline` and `assembly_pipeline`. The fastq pipeline is recommended because the choice of assembly method can impact the results. 
+
+All of the code you will need to run this analysis is located in the appropriate directory. The pipelines require the following to run:
 
 HMMER3  
 bowtie2  
@@ -9,13 +11,15 @@ R package randomForest
 R package DMwR, can be installed using:
 `install_version("DMwR", version = "0.9.1", repos = "http://cran.us.r-project.org")`
 
-The pipeline assumes a suffix of _1.fastq and _2.fastq for paired-end reads for each sample. To run the pipeline on multiple samples, create a file with the path to your read files, excluding the suffixes. 
+The fastq pipeline assumes a suffix of _1.fastq and _2.fastq for paired-end reads for each sample. 
+
+To run the pipeline on multiple samples, create a file with the path to your read files, excluding the suffixes. 
 
 `cat samples.txt | while read i; do ./run_invasiveness_index.sh $i; done`
 
 Where samples.txt may contain:
 
-path_to_fastqs/sampleID1   
-path_to_fastqs/sampleID2  
-path_to_fastqs/sampleID3  
+path_to_samples/sampleID1   
+path_to_samples/sampleID2  
+path_to_samples/sampleID3  
 
