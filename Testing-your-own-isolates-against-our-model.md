@@ -9,7 +9,7 @@ samtools
 BBMap (can be installed with Bioconda)  
 R package randomForest  
 R package DMwR, can be installed using:
-`library(devtools); install_version("DMwR", version = "0.9.1", repos = "http://cran.us.r-project.org")`
+`library(devtools); remotes::install_github("cran/DMwR")`
 
 The fastq pipeline assumes a suffix of _1.fastq and _2.fastq for paired-end reads for each sample. 
 
