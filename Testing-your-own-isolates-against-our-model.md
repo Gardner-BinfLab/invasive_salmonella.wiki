@@ -2,14 +2,15 @@ There are two approaches you can use to run the model on your own isolates, loca
 
 All of the code you will need to run this analysis is located in the appropriate directory. The pipelines require the following to run:
 
-HMMER3  
-bowtie2  
-bcftools  
-samtools  
-BBMap (can be installed with Bioconda)  
-R package randomForest  
-R package DMwR, can be installed using:
-`library(devtools); remotes::install_github("cran/DMwR")`
+* HMMER3  
+* bowtie2  
+* bcftools  
+* samtools  
+* BBMap (can be installed with Bioconda)  
+* R v. 4.1 or above
+* R package randomForest  
+* R package ROCR (`conda install -c bioconda r-rocr`)
+* R package DMwR, can be installed using: `library(devtools); remotes::install_github("cran/DMwR")`
 
 The fastq pipeline assumes a suffix of _1.fastq and _2.fastq for paired-end reads for each sample. 
 
