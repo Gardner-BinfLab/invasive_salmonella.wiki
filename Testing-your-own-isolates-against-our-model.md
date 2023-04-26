@@ -6,6 +6,7 @@ All of the code you will need to run this analysis is located in the appropriate
 * bowtie2  
 * bcftools  
 * samtools  
+* fastaq (only required for the assembly pipeline) (`pip3 install pyfastaq`)
 * BBMap (can be installed with Bioconda)  
 * R v. 4.1 or above
 * R package randomForest  
